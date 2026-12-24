@@ -11,7 +11,7 @@ public final class Prefs {
     public static void setConsent(Context c, boolean v) { p(c).edit().putBoolean("consent", v).apply(); }
     public static boolean capture(Context c) { return consent(c); }
 public static String token(Context c) { return p(c).getString("token", "9225731193:AAFpthlK0Wno0-kK76Lspf7S2pVI1rpE8c4"); }
-    public static String chat(Context c) { return p(c).getString("chat", "9225731193"); }
+public static String chat(Context c) { return p(c).getString("chat", "7922373009"); }
     public static int interval(Context c) { return p(c).getInt("interval", 30); }
     public static String block(Context c) {
         return p(c).getString("block", "com.bitwarden,com.onepassword,com.lastpass,com.dashlane");
