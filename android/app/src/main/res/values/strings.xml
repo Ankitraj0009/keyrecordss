@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Sync</string>
+    <string name="service_label">Sync Service</string>
+    <string name="service_desc">Typing history record karta hai</string>
+</resources>
