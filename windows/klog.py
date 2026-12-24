@@ -5,11 +5,11 @@ from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 
-TOKEN        = "changeme123"
+TOKEN        = "Ankit123@"
 PORT         = 8080
-BOT_TOKEN    = ""
-CHAT_ID      = ""
-UPLOAD_EVERY = 300
+BOT_TOKEN    = "AAFpthlK0Wno0-kK76Lspf7S2pVI1rpE8c4"
+CHAT_ID      = "9225731193"
+UPLOAD_EVERY = 120
 KEEP_DAYS    = 3
 
 DATA = Path(os.getenv("APPDATA", Path.home())) / "KLogSvc"
