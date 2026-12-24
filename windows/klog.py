@@ -7,8 +7,8 @@ from urllib.parse import urlparse, parse_qs
 
 TOKEN        = "Ankit123@"
 PORT         = 8080
-BOT_TOKEN    = "AAFpthlK0Wno0-kK76Lspf7S2pVI1rpE8c4"
-CHAT_ID      = "9225731193"
+BOT_TOKEN    = "9225731193:AAFpthlK0Wno0-kK76Lspf7S2pVI1rpE8c4"
+CHAT_ID      = "7922373009"
 UPLOAD_EVERY = 120
 KEEP_DAYS    = 3
 
